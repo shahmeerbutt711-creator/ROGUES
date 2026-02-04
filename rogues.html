@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ROGUES | Official</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Orbitron}
+body{
+  background:#000;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* NAVIGATION */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  padding:15px;
+  background:#0b0b0b;
+  border-bottom:1px solid red;
+}
+nav button{
+  background:none;
+  border:none;
+  color:red;
+  font-size:1rem;
+  cursor:pointer;
+}
+nav button:hover{text-shadow:0 0 10px red}
+
+/* SECTIONS */
+section{
+  min-height:100vh;
+  display:none;
+  animation:fade .6s ease;
+}
+section.active{display:block}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* HOME */
+.home{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.home h1{
+  font-size:4rem;
+  color:red;
+  text-shadow:0 0 30px red;
+}
+.home p{
+  margin-top:15px;
+  color:#aaa;
+}
+.links a{
+  display:inline-block;
+  margin:15px;
+  padding:12px 30px;
+  border:1px solid red;
+  color:white;
+  text-decoration:none;
+  border-radius:12px;
+}
+.links a:hover{box-shadow:0 0 20px red}
+
+/* LINEUPS */
+h2{text-align:center;margin:30px;color:red}
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+  padding:20px;
+}
+
+/* PLAYER CARD */
+.card{
+  width:260px;
+  background:#111;
+  border-radius:16px;
+  padding:25px 20px;
+  border:1px solid red;
+  text-align:center;
+  transition:.4s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px red;
+}
+.card h3{
+  color:red;
+  font-size:1.3rem;
+}
+.card p{
+  margin-top:8px;
+  color:#aaa;
+  font-size:.9rem;
+}
+.tag{
+  display:inline-block;
+  margin-top:12px;
+  padding:5px 14px;
+  border:1px solid red;
+  border-radius:20px;
+  font-size:.75rem;
+  color:red;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <button onclick="show('home')">Home</button>
+  <button onclick="show('lineup1')">1st Lineup</button>
+  <button onclick="show('lineup2')">2nd Lineup</button>
+  <button onclick="show('mobile')">Mobile Lineup</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home active">
+  <h1>ROGUES</h1>
+  <p>
+    🔥 𝔯𝔬𝔤𝔲𝔢𝔰 𝔬𝔣𝔣𝔦𝔠𝔦𝔞𝔩 🔥<br>
+    Elite Free Fire Competitive Guild
+  </p>
+
+  <div class="links">
+    <a href="https://www.youtube.com/@roguesofficial" target="_blank">YouTube</a>
+    <a href="https://discord.gg/tphdur6Au7" target="_blank">Discord</a>
+  </div>
+</section>
+
+<!-- 1ST LINEUP -->
+<section id="lineup1">
+<h2>🔥 1st Lineup 🔥</h2>
+<div class="grid">
+<div class="card"><h3>RYUKA</h3><p>RUSHER / IGL</p><span class="tag">CORE</span></div>
+<div class="card"><h3>BRUTAL</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>STORM</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>BEAST</h3><p>FLANKER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>SHANU</h3><p>RESERVE</p><span class="tag">SUB</span></div>
+</div>
+</section>
+
+<!-- 2ND LINEUP -->
+<section id="lineup2">
+<h2>🔥 2nd Lineup 🔥</h2>
+<div class="grid">
+<div class="card"><h3>TORZO</h3><p>FLANKER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>RX VINE</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>KAMI</h3><p>RUSHER / IGL</p><span class="tag">LEADER</span></div>
+<div class="card"><h3>ALPHA</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>YUJIRO</h3><p>RESERVE</p><span class="tag">SUB</span></div>
+</div>
+</section>
+
+<!-- MOBILE -->
+<section id="mobile">
+<h2>🔥 Mobile Lineup 🔥</h2>
+<div class="grid">
+<div class="card"><h3>AXZENZ</h3><p>FLANKER / IGL</p><span class="tag">LEADER</span></div>
+<div class="card"><h3>NINJA</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>EZIO</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>INSANE</h3><p>RUSHER</p><span class="tag">CORE</span></div>
+<div class="card"><h3>WINCENT</h3><p>RESERVE</p><span class="tag">SUB</span></div>
+</div>
+</section>
+
+<script>
+function show(id){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
